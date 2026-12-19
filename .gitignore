@@ -19,3 +19,16 @@ __pycache__/
 # OS files
 .DS_Store
 Thumbs.db
+
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# Streamlit secrets
+.streamlit/secrets.toml
