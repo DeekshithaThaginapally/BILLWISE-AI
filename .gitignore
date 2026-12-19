@@ -1,12 +1,21 @@
+# Virtual environment
 .venv/
-<<<<<<< HEAD
-_pycache_/
-.env
-.streamlit/secrets.toml
-*.pyc
-=======
+venv/
+
+# Python cache
 __pycache__/
+*.py[cod]
+
+# Environment variables and secrets
 .env
+.env.*
+!.env.example
 .streamlit/secrets.toml
-*.pyc
->>>>>>> ec8acd3e8aa57dce0c6ba470060f43921cfa5669
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
